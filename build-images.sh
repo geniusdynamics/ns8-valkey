@@ -55,7 +55,7 @@ buildah config --entrypoint=/ \
     --label="org.nethserver.tcp-ports-demand=4" \
     --label="org.nethserver.rootfull=0" \
     --label="org.nethserver.min-core=3.13.0" \
-    --label="org.nethserver.images=docker.io/valkey/valkey:9.1.3-alpine" \
+    --label="org.nethserver.images=docker.io/valkey/valkey:9.2.2-alpine" \
     "${container}"
 # Commit the image
 buildah commit "${container}" "${repobase}/${reponame}"
